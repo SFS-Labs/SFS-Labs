@@ -50,6 +50,7 @@ Sieben First-Party-Dateien innerhalb des vereinbarten Scope geprüft; **222 orig
 
 ## Weitere technische Nachweise
 
+- **Linux-Fernzugriff** — [Architektur und Prüfung zweier Zugangswege](linux-remote-access/README.md). Codex-Aufträge vom iPhone auf einem Linux-Node und direkter Terminalzugang per SSH über Tailscale zum selben Rechner.
 - **REA Stack** — [Abnahme der begrenzten MCP-Orchestrierung](https://github.com/SFS-Labs/security-reviews/blob/main/docs/CAMBER_MULTITOOL_ACCEPTANCE.md) und [erfolgreicher Prüflauf](https://github.com/SFS-Labs/security-reviews/actions/runs/40716523503).
 - **SFS AI Docs** — [Fallstudie zur Dokumentations- und Archivierungsstrecke](sfs-ai-docs.md) mit öffentlichem GitHub-Actions-Prüflauf.
 

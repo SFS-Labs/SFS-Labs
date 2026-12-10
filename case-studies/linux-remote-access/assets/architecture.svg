@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="350" viewBox="0 0 480 350" role="img" aria-labelledby="title description">
+  <title id="title">Two ways to access one Linux node from an iPhone</title>
+  <desc id="description">One iPhone branches into two logical paths. ChatGPT with Codex starts and steers tasks on the selected Linux host. The SSH client uses SSH over Tailscale for a direct terminal. Both paths lead to one Linux node.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#242629"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="478" height="348" rx="8" fill="#FFFFFF" stroke="#E1E2E3" stroke-width="2"/>
+  <g fill="#F6F6F5" stroke="#E1E2E3" stroke-width="2">
+    <rect x="154" y="18" width="172" height="51" rx="5"/>
+    <rect x="16" y="109" width="216" height="107" rx="5"/>
+    <rect x="248" y="109" width="216" height="107" rx="5"/>
+    <rect x="140" y="273" width="200" height="59" rx="5"/>
+  </g>
+  <g fill="none" stroke="#242629" stroke-width="1.7" marker-end="url(#arrow)">
+    <path d="M240 69v20H124v20"/>
+    <path d="M240 69v20h116v20"/>
+    <path d="M124 216v29h85v28"/>
+    <path d="M356 216v29h-85v28"/>
+  </g>
+  <g text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif">
+    <g fill="#242629" font-size="22" font-weight="600">
+      <text x="240" y="51">iPhone</text>
+      <text x="124" y="164">ChatGPT / Codex</text>
+      <text x="356" y="164">SSH client</text>
+      <text x="240" y="310">Linux node</text>
+    </g>
+    <g fill="#62666B" font-size="19">
+      <text x="124" y="137">Agent-assisted work</text>
+      <text x="356" y="137">Direct terminal access</text>
+      <text x="124" y="192">Selected Linux host</text>
+      <text x="356" y="192">SSH over Tailscale</text>
+    </g>
+  </g>
+</svg>
