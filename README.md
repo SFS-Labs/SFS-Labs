@@ -5,7 +5,7 @@
 **Problem- und Prozessanalyse · Anforderungs- und Messkonzeption · Systemdesign · technische Integration · Evaluation**  
 Technical Onboarding Support (Werkstudent) · Essen / NRW · [LinkedIn](https://www.linkedin.com/in/mathias-steinbach/) · [E-Mail](mailto:mathias.steinbach@icloud.com)
 
-I analyse technical and operational questions, define testable requirements, connect data and software interfaces, and assess results against explicit criteria. My focus is implementing AI and automation in businesses. I want to take responsibility from clarifying technical requirements through rollout and involve the people who will use the solution so they can understand and help shape technical decisions. The examples below link the actual work, observed results and primary records.
+I analyse technical and operational questions, define testable requirements, connect data and software interfaces, and assess results against explicit criteria. My focus is implementing AI and automation in businesses. I want to take responsibility from clarifying technical requirements through rollout and involve the people who will use the solution so they can understand and help shape technical decisions. The case studies below describe the work and observed results, with links to primary records where available.
 
 [**All engineering case studies**](https://sfs-labs.github.io/ai-knowledge-ops-lab/work.html) · [**Talk to the portfolio**](https://sfs-labs.github.io/ai-knowledge-ops-lab/interactive.html) · [**Project overview**](https://sfs-labs.github.io/ai-knowledge-ops-lab/recruiter.html) · [**Technical documentation**](https://github.com/SFS-Labs/SFS-Labs/blob/main/case-studies/README.md) · [**Source repositories**](https://github.com/SFS-Labs)
 
@@ -28,6 +28,12 @@ Two native smart-contract evaluation adapters with isolated audit briefings, ori
 An existing Camber agent selected three bounded, read-only REA tools and a GitHub Actions executor made **three actual MCP tool calls**, with **33 validations** passing. The recorded tool catalog exposed 229 tools, but only the three allowed operations were invoked. This is a source-backed demonstration of controlled model-to-tool integration, **not** an unattended Camber self-start, customer APK analysis or autonomous unrestricted agent.
 
 [Graphite case study](https://sfs-labs.github.io/ai-knowledge-ops-lab/agent-systems.html) · [Protocol and run](https://github.com/SFS-Labs/security-reviews/blob/main/docs/CAMBER_MULTITOOL_ACCEPTANCE.md) · [Successful Actions job](https://github.com/SFS-Labs/security-reviews/actions/runs/40716523503)
+
+### Linux remote access · agent work and direct terminal access
+
+I selected the Linux node as a Codex execution target from my iPhone and checked the existing SSH route over Tailscale. The reported Codex `hostname` matched a local run. The SSH journal recorded an opened session whose source address matched the iPhone's address in Tailscale.
+
+[Architecture and verification](case-studies/linux-remote-access/README.md)
 
 ### HubSpot–Stripe · billing reconciliation and cost modelling
 
