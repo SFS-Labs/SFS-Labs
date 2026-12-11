@@ -9,6 +9,12 @@ I analyse technical and operational questions, define testable requirements, con
 
 [**All engineering case studies**](https://sfs-labs.github.io/ai-knowledge-ops-lab/work.html) · [**Talk to the portfolio**](https://sfs-labs.github.io/ai-knowledge-ops-lab/interactive.html) · [**Project overview**](https://sfs-labs.github.io/ai-knowledge-ops-lab/recruiter.html) · [**Technical documentation**](https://github.com/SFS-Labs/SFS-Labs/blob/main/case-studies/README.md) · [**Source repositories**](https://github.com/SFS-Labs)
 
+## Fixed-scope GitHub Actions and API check
+
+**Fixed price: USD 150.** For one repository, one GitHub Actions workflow and one API endpoint, SFS.Labs delivers a reproducible check of the workflow and API, three executable checks with expected outcomes, a brief findings report, and handover notes. The work uses a public or sanitized test environment and does not require production credentials.
+
+To request the check, [email SFS.Labs](mailto:contact@sfs-labs.dev?subject=GitHub%20Actions%20and%20API%20check) with the workflow link, endpoint type, and expected behavior. We confirm scope, delivery date and funded payment terms before starting. The [GitOps and documentation case study](case-studies/sfs-ai-docs.md) shows a previous workflow verification.
+
 ## Selected work
 
 ### Cybersecurity · Penetration Testing · CTF Engineering (November 2026)
